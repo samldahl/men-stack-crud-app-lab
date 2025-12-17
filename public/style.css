@@ -1,0 +1,20 @@
+.itemBox {
+    display: flex;
+    border: 5px solid rgb(235, 235, 235);
+    border-radius: 10px;
+    margin: 10px;
+
+}
+
+.itemDetails {
+    padding: 20px;
+}
+
+.inputDiv {
+    display: flex;
+    margin: 10px;
+}
+
+.itemImg {
+    max-width: 600px;
+}

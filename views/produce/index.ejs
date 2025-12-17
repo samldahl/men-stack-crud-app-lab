@@ -1,0 +1,30 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inventory Manager</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>All Produce Items</h1>
+  
+  <a href="/produce/new">Add New Produce Item</a>
+  
+  <ul>
+    <% produce.forEach(item => { %>
+        <div class="itemBox">
+        <% if (item.ItemImageUrl) { %>
+          <img src="<%= item.ItemImageUrl %>" alt="<%= item.Name %>" width="100">
+        <% } %>
+        <div class="itemDetails">
+        <strong><%= item.Name %></strong> - $<%= item.Price %>
+        <br>
+        Status: <%= item.ItemStatus %>
+        <br>
+        <a href="/produce/<%= item._id %>">View Details</a>
+        </div>
+        </div>
+    <% }) %>
+  </ul>
+</body>

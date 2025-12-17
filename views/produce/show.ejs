@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= produce.Name %> - Details</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a href="/produce">Back to All Produce</a>
+  
+  <h1><%= produce.Name %></h1>
+  
+  <div class="itemBox">
+    <% if (produce.ItemImageUrl) { %>
+      <div class="itemImg">
+      <img src="<%= produce.ItemImageUrl %>" alt="<%= produce.Name %>" width="200"> </div>
+    <% } %>
+    
+    
+    <div class="itemDetails">
+      <p><strong>ID:</strong> <%= produce.ID %></p>
+      <p><strong>Name:</strong> <%= produce.Name %></p>
+      <p><strong>Price:</strong> $<%= produce.Price %></p>
+      <p><strong>Tags:</strong> <%= produce.Tags %></p>
+      <p><strong>Item Unit:</strong> <%= produce.ItemUnit || 'N/A' %></p>
+      <p><strong>Status:</strong> <%= produce.ItemStatus %></p>
+      <p><strong>Created At:</strong> <%= produce.CreatedAt %></p>
+      <a href="/produce/<%= produce._id %>/edit">Edit</a>
+  
+    </div>
+  </div>
+</body>
+</html>
